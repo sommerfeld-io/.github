@@ -2,7 +2,8 @@
 name: Story
 about: Describe a new feature (only one single feature at best)
 title: ''
-labels: story, needs-triage
+labels: ''
+type: Feature
 assignees: ''
 ---
 
