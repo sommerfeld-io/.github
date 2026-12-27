@@ -7,3 +7,5 @@ Please include a summary of the change and which issue is fixed. Please also inc
 - [ ] GitHub Copilot has reviewed this PR
 - [ ] A human reviewer has reviewed this PR
 - [ ] I have addressed all reviewer comments and suggestions
+
+<!-- markdownlint-disable-file MD041 -->
