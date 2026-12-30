@@ -25,3 +25,15 @@ updates:
     directory: .devcontainer
     schedule:
       interval: weekly
+
+  # All submodules in one pull request.
+  - package-ecosystem: gitsubmodule
+    directory: /
+    schedule:
+      interval: daily # Monday to Friday
+      time: "11:30"
+      timezone: Europe/Berlin
+    groups:
+      submodules:
+        patterns:
+          - "*"

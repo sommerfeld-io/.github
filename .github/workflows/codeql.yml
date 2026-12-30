@@ -12,9 +12,16 @@ on:
       - '.github/workflows/dev-environment.yml'
       - '.vscode/**'
       - '.gitkeep'
+      # Git submodules
+      - '.task'
+      - '.vscode'
   pull_request:
     branches:
       - main
+    paths-ignore:
+      # Git submodules
+      - '.task'
+      - '.vscode'
   schedule:
     - cron: '0 5 * * 0'
 
