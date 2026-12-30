@@ -5,14 +5,11 @@ on:
   issues:
     types:
       - opened
+  # No paths-ignore: submodule updates must be added to the project, too
   pull_request:
     types:
       - opened
       - assigned
-    paths-ignore:
-      # Git submodules
-      - '.task'
-      - '.vscode'
   workflow_call:
     secrets:
       GH_TOKEN_REPO_AND_PROJECT:
@@ -27,11 +24,8 @@ jobs:
       issues: write
       pull-requests: write
       repository-projects: write
+    # No checkout: a submodule that cannot be fetched must not block this job
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v7
-        with:
-          submodules: true
       - name: Add to project sommerfeld-io (issues and PRs)
         uses: actions/add-to-project@main
         with:
