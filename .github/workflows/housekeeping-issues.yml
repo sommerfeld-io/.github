@@ -9,6 +9,10 @@ on:
     types:
       - opened
       - assigned
+    paths-ignore:
+      # Git submodules
+      - '.task'
+      - '.vscode'
   workflow_call:
     secrets:
       GH_TOKEN_REPO_AND_PROJECT:
